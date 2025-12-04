@@ -1,0 +1,191 @@
+/* Reset básico: zera margens e paddings padrão */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo geral do body */
+body {
+  background-color: #0e2136;
+  font-family: "Arial", sans-serif;
+}
+
+/* Container opcional para centralizar conteúdo */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Estilo do cabeçalho */
+header {
+ background-color: #4d4d4dc2;
+  color: white;
+  width: 100%;
+  padding: 1px 0;
+}
+
+.conteudo-header {
+  display: flex;
+  align-items: center; /* Alinha verticalmente */
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+
+.menu-botoes {
+  display: flex;
+  gap: 55px;
+  margin-right: 20px;
+}
+
+.botao {
+  background-color: #323232;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background-color: #727272;
+}
+
+/* Imagem do topo (logo) */
+.logo-header {
+  margin-left: 20px;
+  width: 180px;
+  height: auto;
+}
+
+/* Seção "OBJETIVOS" */
+.BASICO{
+  background-color: rgb(255, 255, 255);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 30px;
+  margin: 20px auto;
+  text-align: center;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: rgb(120, 120, 120);
+}
+
+.BASICO-DETALHES{
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  text-align: center;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: rgb(255, 255, 255);
+}
+
+.ADVANCED{
+  background-color: rgb(25, 13, 137);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 30px;
+  margin: 20px auto;
+  text-align: center;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: rgb(139, 245, 255);
+}
+
+.ADVANCED-DETALHES{
+  background-color: rgba(63, 50, 178, 0.552);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  text-align: center;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+
+.DELUXE{
+  background-color: rgb(0, 0, 0);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: rgb(212, 149, 0);
+  text-align: center;
+}
+
+.DELUXE-DETALHES{
+  background-color: rgba(0, 0, 0, 0.484);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  text-align: center;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+.FAÇA-SEU-ORÇAMENTO {
+  display: flex;
+  align-items: center; /* Alinha verticalmente */
+  justify-content: space-between;
+  margin-left: 600px;
+  padding: 10px 20px;
+}
+.DESC {
+  background-color: #076300;
+  color: rgb(255, 255, 255);
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+  text-align: center;
+}
+
+.DESC:hover {
+  background-color: #00ff51;
+}
+
+.sobre h2 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.titulo-B-READER {
+  font-weight: 900;
+}
+
+/* Seção "Elenco Principal" */
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #4d4d4dd2;
+  color: white;
+  margin-top: 40px;
+}
+
+/* SS, EU COPIEI E COLEI O CSS DAS OUTRS PAGINAS*/

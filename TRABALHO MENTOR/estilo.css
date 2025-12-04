@@ -1,0 +1,121 @@
+/* Reset básico: zera margens e paddings padrão */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo geral do body */
+body {
+  background-image: url("BACKGROUND.jpg");
+  font-family: "Arial", sans-serif;
+}
+
+/* Container opcional para centralizar conteúdo */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Estilo do cabeçalho */
+header {
+  background-color: #4d4d4dc2;
+  color: white;
+  width: 100%;
+  padding: 1px 0;
+}
+
+.conteudo-header {
+  display: flex;
+  align-items: center; /* Alinha verticalmente */
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+
+.menu-botoes {
+  display: flex;
+  gap: 55px;
+  margin-right: 20px;
+}
+
+.botao {
+  background-color: #323232;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background-color: #727272;
+}
+
+/* Imagem do topo (logo) */
+.logo-header {
+  margin-left: 20px;
+  width: 180px;
+  height: auto;
+}
+
+/* Seção "OBJETIVOS" */
+.sobre {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+
+.sobre h2 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.titulo-sobre {
+  font-weight: 900;
+}
+
+/* Seção "Elenco Principal" */
+.elenco {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 30px;
+  margin: 30px auto;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+
+.elenco ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.elenco li {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #4d4d4dd2;
+  color: white;
+  margin-top: 175px;
+}
